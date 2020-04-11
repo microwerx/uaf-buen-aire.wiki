@@ -1,5 +1,14 @@
 Welcome to the uaf-buen-aire wiki!
 
+-----
+#### Note for team (to be deleted later):
+Include:
+* What it does
+* What parameters it takes
+* Examples (as much as possible) -- how & when you would use it
+* Mechanics
+-----
+
 # Getting Started
 
 
