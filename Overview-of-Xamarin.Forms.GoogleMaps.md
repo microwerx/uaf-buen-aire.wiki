@@ -4,8 +4,9 @@ Xamarin.Forms.GoogleMaps is a package for Xamarin that is focused on creating cu
 * Simple tile layers
 * Events for camera movement
 
-For example, here is the client-side code for putting a tile layer on a map:
+For example, here is the client-side code for putting a tile layer on a map, using OpenStreetMap as an example:
 ```C#
+Map map = new Map();
 TileLayer tileLayer = TileLayer.FromTileUri((x, y, zoom) => new Uri($"https://tile.openstreetmap.org/{zoom}/{x}/{y}.png"));
 map.TileLayers.Add(tileLayer);
 ```
