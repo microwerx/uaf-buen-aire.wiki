@@ -5,3 +5,8 @@ Xamarin.Forms.GoogleMaps is a package for Xamarin that is focused on creating cu
 * Events for camera movement
 
 For example, here is the client-side code for putting a tile layer on a map:
+```C#
+TileLayer tileLayer = TileLayer.FromTileUri((x, y, zoom) => new Uri($"https://uafbuenaire.azurewebsites.net/api/machinelearning/{zoom}/{x}/{y}"));
+
+            map.TileLayers.Add(tileLayer);
+```
