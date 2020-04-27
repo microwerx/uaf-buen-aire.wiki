@@ -5,7 +5,7 @@ To set a pin's icon, use the `BitmapDescriptorFactory` class to generate a `Bitm
   * From a *stream* with `BitmapDescriptorFactory.FromStream`
   * From a *view* with `BitmapDescriptorFactory.FromView`
 
-Of these three methods, the only method that worked was `FromBundle`, which loads the image from a platform-specific folder, for example the Assets/ folder on the Android platform. 
+Of these three methods, the only method that worked was `FromBundle`, which loads the image from a platform-specific folder. 
 
 This is an example of creating a pin with a custom icon:
 ```C#
@@ -17,5 +17,5 @@ Pin pin1 = new Pin
     Icon = BitmapDescriptorFactory.FromBundle("Fifty.png")
 };
 ```
-
+The pin was given the image `fifty.png` as an icon, which was simply a PNG placed in the Android Assets/ folder or the iOS BundleResource/ folder.
 
