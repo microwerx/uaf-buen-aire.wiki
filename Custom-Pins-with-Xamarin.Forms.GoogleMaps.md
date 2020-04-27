@@ -19,5 +19,5 @@ Pin pin1 = new Pin
 ```
 The pin was given the image `fifty.png` as an icon, which was simply a PNG placed in the Android Assets/ folder or the iOS BundleResource/ folder.
 
-For more information, see [CustomPinsPage.xaml.cs](https://github.com/amay077/Xamarin.Forms.GoogleMaps/blob/master/XFGoogleMapSample/XFGoogleMapSample/CustomPinsPage.xaml.cs) in the XF.GoogleMaps repository
+For more information, see [CustomPinsPage.xaml.cs](https://github.com/amay077/Xamarin.Forms.GoogleMaps/blob/master/XFGoogleMapSample/XFGoogleMapSample/CustomPinsPage.xaml.cs) in the XF.GoogleMaps repository.
 
