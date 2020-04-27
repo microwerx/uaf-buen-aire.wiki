@@ -8,4 +8,4 @@ PurpleAir sensors collect data on:
   * Temperature
   * Humidity
 
-Furthermore, this data is all publicly available through an API at [](https://www.purpleair.com/json). See our page on gathering data from PurpleAir or [PurpleAir's public Google Doc](https://docs.google.com/document/d/15ijz94dXJ-YAZLi9iZ_RaBwrZ4KtYeCy08goGBwnbCU/edit).
+Furthermore, this data is all publicly available through an API at [https://www.purpleair.com/json](https://www.purpleair.com/json). See our page on gathering data from PurpleAir or [PurpleAir's public Google Doc](https://docs.google.com/document/d/15ijz94dXJ-YAZLi9iZ_RaBwrZ4KtYeCy08goGBwnbCU/edit).
