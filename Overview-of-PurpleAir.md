@@ -7,3 +7,5 @@ PurpleAir sensors collect data on:
   * PM 10 (Particulate Matter 10 microns in diameter)
   * Temperature
   * Humidity
+
+Furthermore, this data is all publicly available through an API at [](https://www.purpleair.com/json). See our page on gathering data from PurpleAir or [PurpleAir's public Google Doc](https://docs.google.com/document/d/15ijz94dXJ-YAZLi9iZ_RaBwrZ4KtYeCy08goGBwnbCU/edit)
