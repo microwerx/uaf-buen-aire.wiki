@@ -45,7 +45,7 @@ Include:
 
 # Customizing Map Pins
  * [Overview of Xamarin.Forms.GoogleMaps](https://github.com/microwerx/uaf-buen-aire/wiki/Overview-of-Xamarin.Forms.GoogleMaps)
-
+ * [Custom Pins with Xamarin.Forms.GoogleMaps](https://github.com/microwerx/uaf-buen-aire/wiki/Custom-Pins-with-Xamarin.Forms.GoogleMaps)
 
 # Emulator Screenshots
 
