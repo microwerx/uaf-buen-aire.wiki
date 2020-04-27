@@ -1,9 +1,9 @@
 The Pin class in XF.GoogleMaps has an `Icon` property, which can be set by the programmer to display a custom pin icon when the pin is added to a map. `Icon` is of type `BitmapDescriptor`, which is a class that contains a PNG or a BMP. 
 
 To set a pin's icon, use the `BitmapDescriptorFactory` class to generate a `BitmapDescriptor`. The source image can be loaded in one of three different ways:
-  * From a *bundle* with `BitmapDescriptorFactory.FromBundle`
-  * From a *stream* with `BitmapDescriptorFactory.FromStream`
-  * From a *view* with `BitmapDescriptorFactory.FromView`
+  * From a **bundle** with `BitmapDescriptorFactory.FromBundle`
+  * From a **stream** with `BitmapDescriptorFactory.FromStream`
+  * From a **view** with `BitmapDescriptorFactory.FromView`
 
 Of these three methods, the only method that worked was `FromBundle`, which loads the image from a platform-specific folder. 
 
