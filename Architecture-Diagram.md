@@ -1,1 +1,1 @@
-[Architecture Diagram Photo](https://github.com/microwerx/uaf-buen-aire/blob/master/architecture-diagram.PNG)
+![Architecture Diagram Photo](https://github.com/microwerx/uaf-buen-aire/blob/master/architecture-diagram.PNG)
