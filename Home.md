@@ -37,9 +37,9 @@ Include:
 # Data Sources
 
 
-## Purple Air
+## PurpleAir
  * [Overview of PurpleAir](https://github.com/microwerx/uaf-buen-aire/wiki/Overview-of-PurpleAir)
-
+ * [Gathering PurpleAir Data](https://github.com/microwerx/uaf-buen-aire/wiki/Gathering-PurpleAir-Data)
 ## UAF Smoke
 
 
