@@ -1,3 +1,5 @@
+See also [PurpleAir's public Google Doc](https://docs.google.com/document/d/15ijz94dXJ-YAZLi9iZ_RaBwrZ4KtYeCy08goGBwnbCU/edit)
+
 PurpleAir's sensor data is conveniently provided at a public API, [purpleair.com/json](https://www.purpleair.com/json). This API returns one long JSON file containing the current data of every PurpleAir sensor in the world. For our applications, that is too many. The API *can* return specific sensors by using the syntax `purpleair.com/json?show=<SensorID>|<SensorID>|...` but that only works if one knows beforehand the IDs of the sensors one wants. There is no good solution for getting all the sensors in an area, which is what this app needs to do.
 In order to make that happen, Buen Aire's server-side needs to do a few things:
 
