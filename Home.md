@@ -21,7 +21,7 @@ Include:
 ## Original MVP
 
 
-## Architecture Diagram
+## [Architecture Diagram](https://github.com/microwerx/uaf-buen-aire/wiki/Architecture-Diagram)
 
 
 ## Tools
