@@ -22,7 +22,7 @@ When logged in, the default path is /home/<uausername> but the data is in /impor
 Here's how to launch the notebook:
 
 1. On local machine (NOT chinook): 
-ssh lklundell@chinook03.alaska.edu -NL 12345:localhost:23456
+`ssh lklundell@chinook03.alaska.edu -NL 12345:localhost:23456`
 
 2. Open another terminal, log in first with `ssh -Y lklundell@chinook03.alaska.edu`. 
 
