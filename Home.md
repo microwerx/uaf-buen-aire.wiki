@@ -40,8 +40,9 @@ Include:
 ## PurpleAir
  * [Overview of PurpleAir](https://github.com/microwerx/uaf-buen-aire/wiki/Overview-of-PurpleAir)
  * [Gathering PurpleAir Data](https://github.com/microwerx/uaf-buen-aire/wiki/Gathering-PurpleAir-Data)
-## UAF Smoke
 
+## UAF Smoke
+* [Accessing UAF Smoke Data on Chinook](https://github.com/microwerx/uaf-buen-aire/wiki/Accessing-UAF-Smoke-Data-on-Chinook)
 
 # Customizing Map Pins
  * [Overview of Xamarin.Forms.GoogleMaps](https://github.com/microwerx/uaf-buen-aire/wiki/Overview-of-Xamarin.Forms.GoogleMaps)
