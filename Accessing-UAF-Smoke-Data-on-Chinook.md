@@ -1,9 +1,9 @@
 ## Request Access
 
-Dr. Mao (or other Principal Investigator) will initiate the request then I [arequested through RCS](https://www.gi.alaska.edu/form/user-account-application-rcs-)
+Dr. Mao (or other Principal Investigator) will initiate the request then I [requested through RCS](https://www.gi.alaska.edu/form/user-account-application-rcs-)
 
-Host: chinook.alaska.edu (but also access to chinook03 was used)
-Username: <UAF username>
+Host: chinook.alaska.edu (but access to chinook03 was used in examples below)
+Username: <UAF username> but lklundell will be used for the examples below
 Password: Your UA password used for EDIR, Blackboard, UAOnline, et cetera.
 Default UNIX Group: wldfire
 
@@ -15,5 +15,28 @@ RCS provides this [documentation](https://uaf-rcs.gitbook.io/uaf-rcs-hpc-docs/hp
 
 When logged in, the default path is /home/<uausername> but the data is in /import/c1/WLDFIRE/UAFSmoke.
 
+`ssh lklundell@chinook03.alaska.edu`
 
+## Launching Jupyter Notebook
+
+Here's how to launch the notebook:
+
+1. On local machine (NOT chinook): 
+ssh lklundell@chinook03.alaska.edu -NL 12345:localhost:23456
+
+2. Open another terminal, log in first with ssh -Y lklundell@chinook03.alaska.edu. 
+On chinook03,
+Load environment:
+`conda activate lklundellenv`
+
+Load Anaconda:
+`module load lang/Anaconda3/5.3.0`
+
+Launch notebook:
+`jupyter-notebook --no-browser --ip=0.0.0.0 --port 23456`
+
+3. On my local machine (NOT chinook):
+Open a web browser
+Copy the `http://(chinook03.rcs.alaska.edu or 127.0.0.1):23456/?token=SOMETHINGHERE` line
+In the browser paste `http://(chinook03.rcs.alaska.edu or 127.0.0.1):23456/?token=SOMETHINGHERE` and replace (chinook03.rcs.alaska.edu or 127.0.0.1) with `localhost`, and replace `23456` with `12345`
 
