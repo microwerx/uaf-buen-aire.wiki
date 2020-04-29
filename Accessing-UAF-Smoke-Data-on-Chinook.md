@@ -24,8 +24,9 @@ Here's how to launch the notebook:
 1. On local machine (NOT chinook): 
 ssh lklundell@chinook03.alaska.edu -NL 12345:localhost:23456
 
-2. Open another terminal, log in first with ssh -Y lklundell@chinook03.alaska.edu. 
-On chinook03,
+2. Open another terminal, log in first with `ssh -Y lklundell@chinook03.alaska.edu`. 
+
+On chinook03:
 Load environment:
 `conda activate lklundellenv`
 
