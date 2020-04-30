@@ -19,7 +19,7 @@ Include:
 
 
 ## Original MVP
-
+"Build an Android app and back-end service to display air quality information for Alaska using data from various sources."
 
 ## [Architecture Diagram](https://github.com/microwerx/uaf-buen-aire/wiki/Architecture-Diagram)
 
