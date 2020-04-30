@@ -72,3 +72,6 @@ Here's how to launch the notebook. If you have just completed the steps above, y
 Open a web browser
 Copy the and paste `http://(chinook03.rcs.alaska.edu or 127.0.0.1):23456/?token=SOMETHINGHERE` line into a web browser and replace `(chinook03.rcs.alaska.edu or 127.0.0.1)` with `localhost`, and `23456` with `12345`
 
+
+See [Launching a Jupyter Notebook](https://github.com/microwerx/uaf-buen-aire/wiki/Launching-Jupyter-Notebook-for-Data-Analysis) for next steps.
+
