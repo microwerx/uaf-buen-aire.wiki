@@ -25,7 +25,7 @@ When logged in, the default path is /home/<uausername> but the data is in /impor
 
 `module load lang/Anaconda3/5.3.0`
 
-2. To create the environment within your home directory, including the installation of required packages:
+2. To create the environment within your home directory, including the installation of required packages for UAF Smoke data analysis:
 
 `conda create -n newEnv xarray geos cartopy` 
 
