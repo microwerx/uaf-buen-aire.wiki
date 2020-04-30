@@ -11,11 +11,36 @@ Default UNIX Group: wldfire
 
 RCS provides this [documentation](https://uaf-rcs.gitbook.io/uaf-rcs-hpc-docs/hpc) on logging in. Additional resources for navigating a Linux environment and command line can be found [here](https://software-carpentry.org/lessons/).
 
-## Creating an environment & download Python packages
-
 When logged in, the default path is /home/<uausername> but the data is in /import/c1/WLDFIRE/UAFSmoke.
 
 `ssh lklundell@chinook03.alaska.edu`
+
+
+## Creating an environment & download Python packages
+
+Load Anaconda:
+
+`module load lang/Anaconda3/5.3.0`
+
+To create the environment within your home directory, including the installation of required packages:
+
+`conda create -n newEnv xarray geos cartopy` 
+
+Activate the environment:
+
+`conda activate newEnv`
+`conda install -c anaconda ipykernel`
+`conda install -c conda-forge jupyterlab`
+
+To install additional libraries as needed:
+
+`conda install library`
+
+Install ipykernel in new environment:
+
+`python -m ipykernel install --user --name=newEnv`
+
+Note: This site was helpful in figuring out how to [link a conda environment to Jupyter Notebook](https://medium.com/@nrk25693/how-to-add-your-conda-environment-to-your-jupyter-notebook-in-just-4-steps-abeab8b8d084)
 
 ## Launching Jupyter Notebook
 
