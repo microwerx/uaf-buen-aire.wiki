@@ -55,5 +55,7 @@ Include:
 
 # Goals for project continuation
 
-
+Results from User Testing include ideas like:
+* Mapping a route
+* Including wind speed
 
