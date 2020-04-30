@@ -66,5 +66,5 @@ Here's how to launch the notebook. If you have just completed the steps above, y
 
 6. On local machine (NOT chinook):
 Open a web browser
-Copy the and paste `http://(chinook03.rcs.alaska.edu or 127.0.0.1):23456/?token=SOMETHINGHERE` line and replace `(chinook03.rcs.alaska.edu or 127.0.0.1)` with `localhost`, and `23456` with `12345`
+Copy the and paste `http://(chinook03.rcs.alaska.edu or 127.0.0.1):23456/?token=SOMETHINGHERE` line into a web browser and replace `(chinook03.rcs.alaska.edu or 127.0.0.1)` with `localhost`, and `23456` with `12345`
 
