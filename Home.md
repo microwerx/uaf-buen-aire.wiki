@@ -44,6 +44,7 @@ Include:
 
 ## UAF Smoke
 * [Accessing UAF Smoke Data on Chinook](https://github.com/microwerx/uaf-buen-aire/wiki/Accessing-UAF-Smoke-Data-on-Chinook)
+* [Launching a Jupyter Notebook](https://github.com/microwerx/uaf-buen-aire/wiki/Launching-Jupyter-Notebook-for-Data-Analysis)
 
 # Customizing Map Pins
  * [Overview of Xamarin.Forms.GoogleMaps](https://github.com/microwerx/uaf-buen-aire/wiki/Overview-of-Xamarin.Forms.GoogleMaps)
