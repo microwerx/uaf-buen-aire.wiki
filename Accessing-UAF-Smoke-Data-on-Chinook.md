@@ -40,7 +40,7 @@ Install ipykernel in new environment:
 
 `python -m ipykernel install --user --name=newEnv`
 
-Note: This site was helpful in figuring out how to [link a conda environment to Jupyter Notebook](https://medium.com/@nrk25693/how-to-add-your-conda-environment-to-your-jupyter-notebook-in-just-4-steps-abeab8b8d084)
+Note: [This Medium article](https://medium.com/@nrk25693/how-to-add-your-conda-environment-to-your-jupyter-notebook-in-just-4-steps-abeab8b8d084) was helpful in figuring out how to [link a conda environment to Jupyter Notebook.
 
 ## Launching Jupyter Notebook
 
