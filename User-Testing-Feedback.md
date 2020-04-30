@@ -1,4 +1,6 @@
-### User 1:
+User testing done in March & April 2020.
+
+### User 1
 
 * “It looks like normal google maps page so I don’t feel any opportunities”
 * “Scrolling in right now and it still looks like a google map page”
