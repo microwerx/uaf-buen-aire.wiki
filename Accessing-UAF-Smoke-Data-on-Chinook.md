@@ -18,25 +18,25 @@ When logged in, the default path is /home/<uausername> but the data is in /impor
 
 ## Creating an environment & download Python packages
 
-Load Anaconda:
+1. Load Anaconda:
 
 `module load lang/Anaconda3/5.3.0`
 
-To create the environment within your home directory, including the installation of required packages:
+2. To create the environment within your home directory, including the installation of required packages:
 
 `conda create -n newEnv xarray geos cartopy` 
 
-Activate the environment:
+3. Activate the environment and install ipykernel and jupyterlab:
 
 `conda activate newEnv`
 `conda install -c anaconda ipykernel`
 `conda install -c conda-forge jupyterlab`
 
-To install additional libraries as needed:
+4. To install additional libraries as needed:
 
 `conda install library`
 
-Install ipykernel in new environment:
+5. Install ipykernel in new environment:
 
 `python -m ipykernel install --user --name=newEnv`
 
