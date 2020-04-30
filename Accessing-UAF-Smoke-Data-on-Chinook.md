@@ -4,7 +4,7 @@ Dr. Mao (or other Principal Investigator) will initiate the request then user wi
 
 Host: chinook.alaska.edu (but access to chinook03 was used in examples below)
 
-Username: <UAF username> but lklundell will be used for the examples below
+Username: \<UAF username\> but lklundell will be used for the examples below
 
 Password: Your UA password used for EDIR, Blackboard, UAOnline, et cetera.
 
