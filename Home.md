@@ -35,6 +35,7 @@ This project was originally started in Spring 2020 as a Senior Project for CS472
 
 
 # Google API
+* [Where to Place Google Maps API Key (Android)](https://github.com/microwerx/uaf-buen-aire/wiki/Where-to-Place-Google-Maps-API-Key-(Android))
 
 
 # Data Sources
