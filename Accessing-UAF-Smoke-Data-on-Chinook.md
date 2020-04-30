@@ -22,5 +22,6 @@ To view the data:
 
 `cd ../../import/c1/WLDFIRE/UAFSmoke`
 
-See [Launching a Jupyter Notebook](https://github.com/microwerx/uaf-buen-aire/wiki/Launching-Jupyter-Notebook-for-Data-Analysis) for next steps.
+
+### See [Launching a Jupyter Notebook](https://github.com/microwerx/uaf-buen-aire/wiki/Launching-Jupyter-Notebook-for-Data-Analysis) for next steps.
 
