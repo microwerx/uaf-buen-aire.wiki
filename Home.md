@@ -14,7 +14,7 @@ Include:
 
 ## Project Collaborators & Contact
  * Mark Underwood (mark.t.underwood@protonmail.com)
-* Laura Lundell (lauraklundell@gmail.com
+* Laura Lundell (lauraklundell@gmail.com)
 
 # Overview
 
