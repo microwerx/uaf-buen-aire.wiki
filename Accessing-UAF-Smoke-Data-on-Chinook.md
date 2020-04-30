@@ -40,27 +40,28 @@ Install ipykernel in new environment:
 
 `python -m ipykernel install --user --name=newEnv`
 
-Note: [This Medium article](https://medium.com/@nrk25693/how-to-add-your-conda-environment-to-your-jupyter-notebook-in-just-4-steps-abeab8b8d084) was helpful in figuring out how to [link a conda environment to Jupyter Notebook.
+Note: This [Medium article](https://medium.com/@nrk25693/how-to-add-your-conda-environment-to-your-jupyter-notebook-in-just-4-steps-abeab8b8d084) was helpful in figuring out how to [link a conda environment to Jupyter Notebook.
 
 ## Launching Jupyter Notebook
 
-Here's how to launch the notebook:
+Here's how to launch the notebook. If you have just completed the steps above, you can skip steps 2, 3, & 4.
 
 1. On local machine (NOT chinook): 
 `ssh lklundell@chinook03.alaska.edu -NL 12345:localhost:23456`
 
-2. Open another terminal, log in first with `ssh -Y lklundell@chinook03.alaska.edu`. 
+2. Open another terminal, log in first with:
+`ssh -Y lklundell@chinook03.alaska.edu`. 
 
-Load environment:
-`conda activate lklundellenv`
+3. Load environment:
+`conda activate newEnv`
 
-Load Anaconda:
+4. Load Anaconda:
 `module load lang/Anaconda3/5.3.0`
 
-Launch notebook:
+5. Launch notebook:
 `jupyter-notebook --no-browser --ip=0.0.0.0 --port 23456`
 
-3. On my local machine (NOT chinook):
+6. On local machine (NOT chinook):
 Open a web browser
 Copy the `http://(chinook03.rcs.alaska.edu or 127.0.0.1):23456/?token=SOMETHINGHERE` line
 In the browser paste `http://(chinook03.rcs.alaska.edu or 127.0.0.1):23456/?token=SOMETHINGHERE` and replace (chinook03.rcs.alaska.edu or 127.0.0.1) with `localhost`, and replace `23456` with `12345`
