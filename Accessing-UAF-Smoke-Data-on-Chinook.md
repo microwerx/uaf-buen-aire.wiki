@@ -3,8 +3,11 @@
 Dr. Mao (or other Principal Investigator) will initiate the request then user will need to [request through RCS](https://www.gi.alaska.edu/form/user-account-application-rcs-)
 
 Host: chinook.alaska.edu (but access to chinook03 was used in examples below)
+
 Username: <UAF username> but lklundell will be used for the examples below
+
 Password: Your UA password used for EDIR, Blackboard, UAOnline, et cetera.
+
 Default UNIX Group: wldfire
 
 ## Logging in
