@@ -11,6 +11,7 @@ Include:
 
 # Getting Started
 
+This project was originally started in Spring 2020 as a Senior Project for CS472 at UAF, with Dr. Metzgar (CS) as the primary stakeholder and Dr. Mao (UAF Chemistry Professor) as secondary.
 
 ## Project Collaborators & Contact
  * Mark Underwood (mark.t.underwood@protonmail.com)
