@@ -14,12 +14,16 @@ Default UNIX Group: wldfire
 
 RCS provides this [documentation](https://uaf-rcs.gitbook.io/uaf-rcs-hpc-docs/hpc) on logging in. Additional resources for navigating a Linux environment and command line can be found [here](https://software-carpentry.org/lessons/).
 
-When logged in, the default path is /home/<uausername> but the data is in /import/c1/WLDFIRE/UAFSmoke.
+When logged in, the default path is /home/<uausername> but the data is in `/import/c1/WLDFIRE/UAFSmoke`.
 
 `ssh lklundell@chinook03.alaska.edu`
 
+To view the data:
 
-## Creating an environment & download Python packages
+`cd ../../import/c1/WLDFIRE/UAFSmoke`
+
+
+## Creating an environment & with Python packages
 
 1. Load Anaconda:
 
