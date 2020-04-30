@@ -55,7 +55,7 @@ Include:
 
 # Goals for project continuation
 
-Results from User Testing include ideas like:
+Results from [User Testing](https://github.com/microwerx/uaf-buen-aire/wiki/User-Testing-Feedback) include ideas like:
 * Mapping a route
 * Including wind speed
 
