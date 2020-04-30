@@ -55,7 +55,9 @@ Include:
 
 # Goals for project continuation
 
-Results from [User Testing](https://github.com/microwerx/uaf-buen-aire/wiki/User-Testing-Feedback) include ideas like:
+Results from [User Testing](https://github.com/microwerx/uaf-buen-aire/wiki/User-Testing-Feedback) included ideas such as:
 * Mapping a route
 * Including wind speed
+* Voice to text (for search)
+* Map layers that could be toggled on and off instead of separate maps
 
