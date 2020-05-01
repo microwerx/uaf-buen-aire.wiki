@@ -65,4 +65,5 @@ Results from [User Testing](https://github.com/microwerx/uaf-buen-aire/wiki/User
 * Including wind speed
 * Voice to text (for search)
 * Map layers that could be toggled on and off instead of separate maps
+* Customized pins for iOS app
 
