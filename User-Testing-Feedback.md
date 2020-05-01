@@ -27,4 +27,9 @@ User testing done in March & April 2020.
 
 ### User 3:
 
-User performed basic tests without issue. When she performed the third test, she knew intuitively to tap on one of the pins to get the sensor's data. She asked if the app could display wind speed, and seemed satisfied that the UAF Smoke data would account for wind speed. She seemed a little dubious about having a button to manually load sensors onto the map, but was generally in favor of some kind of refresh button.
+* Performed basic tests without issue
+* Knew intuitively to tap on one of the pins to get the sensor's data
+* Asked if the app could display wind speed 
+* Dubious about having a button to manually load sensors onto the map 
+* Refresh button might be a good idea
+
