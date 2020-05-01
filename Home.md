@@ -1,14 +1,5 @@
 Welcome to the uaf-buen-aire wiki!
 
------
-#### Note for team (to be deleted later):
-Include:
-* What it does
-* What parameters it takes
-* Examples (as much as possible) -- how & when you would use it
-* Mechanics
------
-
 # Getting Started
 
 This project was originally started in Spring 2020 as a Senior Project for CS472 at UAF, with Dr. Metzgar (CS) as the primary stakeholder and Dr. Mao (UAF Chemistry Professor) as secondary.
