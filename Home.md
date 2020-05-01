@@ -65,6 +65,7 @@ Results from [User Testing](https://github.com/microwerx/uaf-buen-aire/wiki/User
 * Mapping a route
 * Including wind speed
 * Voice to text (for search)
+* Adding UAF Smoke image data onto the app
 * Map layers that could be toggled on and off instead of separate maps
 * Customized pins for iOS app
 
