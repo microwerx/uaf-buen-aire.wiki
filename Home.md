@@ -17,6 +17,7 @@ This project was originally started in Spring 2020 as a Senior Project for CS472
  * Mark Underwood (mark.t.underwood@protonmail.com)
 * Laura Lundell (lauraklundell@gmail.com)
 * Simeon Ng (ngsimeon90@gmail.com)
+* Joseph Byam (joesphbyam@gmail.com)
 
 # Overview
 
