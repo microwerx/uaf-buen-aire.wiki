@@ -60,6 +60,7 @@ This project was originally started in Spring 2020 as a Senior Project for CS472
 # Goals for project continuation
 
 Results from [User Testing](https://github.com/microwerx/uaf-buen-aire/wiki/User-Testing-Feedback) included ideas such as:
+* Search bar
 * Mapping a route
 * Including wind speed
 * Voice to text (for search)
